@@ -1,0 +1,6 @@
+{
+  "name": "AI Image Analyzer & Document Generator",
+  "description": "Analyze images using Gemini 3.5 AI and generate downloadable, beautifully structured Word reports containing client images and detailed specifications.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
